@@ -1,0 +1,6 @@
+{
+  "name": "Up & Down Cafe UnderGround",
+  "description": "كافيه، مطعم، ولاونج ترفيهي داخل مول كونتينر هاب على كورنيش العصافرة بالإسكندرية. مشروبات، وجبات، بلياردو، سنوكر، بينج بونج، وأجواء لايف يوميًا من 9 صباحًا حتى 3 صباحًا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --font-arabic: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-display: "Barlow Condensed", "Cairo", system-ui, sans-serif;
+  --font-brand: "Outfit", "Cairo", system-ui, sans-serif;
+  --color-cream: #f5efe6;
+  --color-cream-card: #fffaf3;
+  --color-cream-soft: #ede3d5;
+  --color-caramel: #a86d37;
+  --color-caramel-dark: #8c5627;
+  --color-espresso: #5b3315;
+  --color-espresso-deep: #3d210d;
+  --color-umber: #6f523c;
+}
+
+:root {
+  color-scheme: light;
+  background-color: #f5efe6;
+  color: #3d210d;
+  font-family: "Cairo", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f5efe6;
+}
+
+html[dir="ltr"] {
+  font-family: "Outfit", "Cairo", system-ui, -apple-system, sans-serif;
+}
+
+.font-brand {
+  font-family: "Outfit", "Cairo", system-ui, sans-serif;
+}
+
+.font-editorial {
+  font-family: "Barlow Condensed", "Cairo", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+/* Marquee animation matching the roasted espresso ribbon */
+@keyframes cafe-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-cafe-marquee {
+  display: flex;
+  width: max-content;
+  animation: cafe-marquee 26s linear infinite;
+}
+
+.animate-cafe-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cafe-marquee {
+    animation: none;
+  }
+}
+
+/* Subtle slow stamp spin for the circular Discover More seal */
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 18s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-slow-spin {
+    animation: none;
+  }
+}
+
+/* Warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ede3d5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b99778;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8c5627;
+}
